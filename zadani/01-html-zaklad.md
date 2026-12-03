@@ -13,17 +13,17 @@
 ### Git a GitHub
 > 🚀 Jak na to: [návod krok za krokem](00-navod-github.md)
 
-- [ ] Mám účet na GitHubu
-- [ ] Mám veřejný (public) repozitář, který se jmenuje přesně `muj-web`
-- [ ] Umím do něj commitnout a pushnout
-- [ ] Mám zapnuté GitHub Pages a web se mi zobrazuje online
-- [ ] Mám alespoň **5 commitů** se srozumitelnou zprávou
+- [X] Mám účet na GitHubu
+- [X] Mám veřejný (public) repozitář, který se jmenuje přesně `muj-web`
+- [X] Umím do něj commitnout a pushnout
+- [X] Mám zapnuté GitHub Pages a web se mi zobrazuje online
+- [X] Mám alespoň **5 commitů** se srozumitelnou zprávou
 
 ### Struktura stránek
 - [ ] Web má alespoň **3 stránky**, hlavní se jmenuje `index.html`
-- [ ] Každá stránka má `<!DOCTYPE html>`, `<html lang="cs">`, `<head>` a `<body>`
-- [ ] Každá stránka má v `<head>` nastavené kódování `<meta charset="UTF-8">`
-- [ ] Každá stránka má vlastní `<title>`, který odpovídá jejímu obsahu
+- [X] Každá stránka má `<!DOCTYPE html>`, `<html lang="cs">`, `<head>` a `<body>`
+- [X] Každá stránka má v `<head>` nastavené kódování `<meta charset="UTF-8">`
+- [X] Každá stránka má vlastní `<title>`, který odpovídá jejímu obsahu
 
 ### Obsah
 - [ ] Na každé stránce je jeden nadpis `<h1>` a alespoň jeden podnadpis `<h2>`
