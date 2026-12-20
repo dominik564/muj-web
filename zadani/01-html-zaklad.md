@@ -52,16 +52,16 @@
 - [X] Na webu jsou alespoň **2 obrázky** (`<img>`)
 - [X] Každý obrázek má atribut `alt` s krátkým popisem, co na něm je
 - [X] Obrázky jsou uložené ve složce `img/` a v kódu na ně vede relativní cesta (`img/logo.png`)
-- [ ] Obrázky se zobrazují i na GitHub Pages, nejen na tvém počítači
+- [X] Obrázky se zobrazují i na GitHub Pages, nejen na tvém počítači
 
 > 💡 Tip: GitHub Pages rozlišuje velká a malá písmena. `Logo.PNG` a `logo.png` jsou pro něj dva různé soubory. Pojmenovávej obrázky malými písmeny bez diakritiky a mezer.
 
 ### Validace
 Prohlížeč ti zobrazí stránku, i když je v ní chyba. Jiné prohlížeče, vyhledávače nebo čtečky pro nevidomé si s ní ale nemusí poradit. Proto se HTML kontroluje **validátorem**.
 
-- [ ] Zkontroluj **všechny stránky** ve validátoru: [validator.w3.org](https://validator.w3.org/#validate_by_upload)
-- [ ] Oprav všechny chyby (**Error**), aby validátor u každé stránky hlásil, že je v pořádku
-
+- [X] Zkontroluj **všechny stránky** ve validátoru: [validator.w3.org](https://validator.w3.org/#validate_by_upload)
+- [X] Oprav všechny chyby (**Error**), aby validátor u každé stránky hlásil, že je v pořádku
+stránka nefunguje -> použil jsem jinou
 ---
 
 ## 🔍 Challenge (povinná)
@@ -74,10 +74,10 @@ Obě věci jsme v hodině neprobírali. Zjisti si sám, jak fungují. Odkazy na 
 
 Tagy `<video>` a `<audio>` jsme v hodině neprobírali. Vyber si **jeden z nich**, zjisti si sám, jak se používá, a vlož ho na web (třeba trailer, ukázku písničky, znělku seriálu…).
 
-- [ ] Na jedné stránce je vložené video (`<video>`) **nebo** audio (`<audio>`)
-- [ ] Přehrávač má ovládací prvky (play, pauza, hlasitost)
-- [ ] Soubor je uložený ve složce `media/` a má **maximálně 25 MB**
-- [ ] Nad tagem je v kódu **komentář**, ve kterém jednou větou vysvětlíš, co dělá atribut `controls` a co by se stalo bez něj
+- [X] Na jedné stránce je vložené video (`<video>`) **nebo** audio (`<audio>`)
+- [X] Přehrávač má ovládací prvky (play, pauza, hlasitost)
+- [X] Soubor je uložený ve složce `media/` a má **maximálně 25 MB**
+- [X] Nad tagem je v kódu **komentář**, ve kterém jednou větou vysvětlíš, co dělá atribut `controls` a co by se stalo bez něj
 
 Příklad:
 ```html
@@ -93,8 +93,8 @@ Příklad:
 
 Stránku jde rozdělit na části i tagy, které popisují, **co** daná část je.
 
-- [ ] Každá stránka je rozdělená na `<header>`, `<nav>`, `<main>` a `<footer>`
-- [ ] Na `index.html` je nad `<header>` **komentář**, ve kterém 1–2 větami vysvětlíš, k čemu tyto elementy jsou, když stránka vypadá stejně i bez nich
+- [X] Každá stránka je rozdělená na `<header>`, `<nav>`, `<main>` a `<footer>`
+- [X] Na `index.html` je nad `<header>` **komentář**, ve kterém 1–2 větami vysvětlíš, k čemu tyto elementy jsou, když stránka vypadá stejně i bez nich
 
 > 📖 Kde hledat: [Struktura dokumentu a webu (MDN)](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content/Structuring_documents) nebo [HTML Semantic Elements (W3Schools)](https://www.w3schools.com/html/html5_semantic_elements.asp)
 
@@ -124,7 +124,7 @@ Stránku jde rozdělit na části i tagy, které popisují, **co** daná část 
 
 ## 🏁 Odevzdání
 
-- [ ] Všechny body základu a challenge jsou odškrtnuté
+- [X] Všechny body základu a challenge jsou odškrtnuté
 - [ ] Vše je commitnuté a pushnuté na GitHub
 - [ ] Web běží na GitHub Pages
 - [ ] Poslední commit je označený tagem `v1`
