@@ -20,21 +20,21 @@
 - [X] Mám alespoň **5 commitů** se srozumitelnou zprávou
 
 ### Struktura stránek
-- [ ] Web má alespoň **3 stránky**, hlavní se jmenuje `index.html`
+- [X] Web má alespoň **3 stránky**, hlavní se jmenuje `index.html`
 - [X] Každá stránka má `<!DOCTYPE html>`, `<html lang="cs">`, `<head>` a `<body>`
 - [X] Každá stránka má v `<head>` nastavené kódování `<meta charset="UTF-8">`
 - [X] Každá stránka má vlastní `<title>`, který odpovídá jejímu obsahu
 
 ### Obsah
-- [ ] Na každé stránce je jeden nadpis `<h1>` a alespoň jeden podnadpis `<h2>`
-- [ ] Texty jsou rozdělené do odstavců `<p>`
-- [ ] Na webu je alespoň jeden seznam (`<ul>` nebo `<ol>`)
+- [X] Na každé stránce je jeden nadpis `<h1>` a alespoň jeden podnadpis `<h2>`
+- [X] Texty jsou rozdělené do odstavců `<p>`
+- [X] Na webu je alespoň jeden seznam (`<ul>` nebo `<ol>`)
 
 ### Tabulka
-- [ ] Na webu je alespoň **1 tabulka** s hlavičkou `<th>`
-- [ ] Tabulka má alespoň **3 sloupce a 4 řádky** s daty
-- [ ] Tabulka dává smysl, porovnává více položek se stejnými vlastnostmi
-- [ ] V tabulce je alespoň jednou použitý `rowspan` **nebo** `colspan`
+- [X] Na webu je alespoň **1 tabulka** s hlavičkou `<th>`
+- [X] Tabulka má alespoň **3 sloupce a 4 řádky** s daty
+- [X] Tabulka dává smysl, porovnává více položek se stejnými vlastnostmi
+- [X] V tabulce je alespoň jednou použitý `rowspan` **nebo** `colspan`
 
 > 💡 Tip: tabulka se hodí na menu s cenami, postavy a jejich vlastnosti, díly seriálu, otevírací dobu… Dlouhý text o jedné věci do tabulky nepatří, ten patří do odstavce.
 
@@ -43,15 +43,15 @@
 > - `colspan` (přes více **sloupců**): nadpis *Statistiky* nad sloupci síla / rychlost / životy, řádek *Řada 2* přes celou šířku tabulky, poznámka *Zavřeno* přes všechny časy v otevírací době
 
 ### Odkazy
-- [ ] Na každé stránce je **stejná navigace** s odkazy na všechny stránky webu
-- [ ] Alespoň **2 odkazy na jiné weby**, které se otevřou v nové záložce (`target="_blank"`)
-- [ ] Alespoň **1 odkaz na e-mail** (`mailto:`)
-- [ ] Všechny odkazy fungují, žádný nevede „do prázdna“
+- [X] Na každé stránce je **stejná navigace** s odkazy na všechny stránky webu
+- [X] Alespoň **2 odkazy na jiné weby**, které se otevřou v nové záložce (`target="_blank"`)
+- [X] Alespoň **1 odkaz na e-mail** (`mailto:`)
+- [X] Všechny odkazy fungují, žádný nevede „do prázdna“
 
 ### Obrázky
-- [ ] Na webu jsou alespoň **2 obrázky** (`<img>`)
-- [ ] Každý obrázek má atribut `alt` s krátkým popisem, co na něm je
-- [ ] Obrázky jsou uložené ve složce `img/` a v kódu na ně vede relativní cesta (`img/logo.png`)
+- [X] Na webu jsou alespoň **2 obrázky** (`<img>`)
+- [X] Každý obrázek má atribut `alt` s krátkým popisem, co na něm je
+- [X] Obrázky jsou uložené ve složce `img/` a v kódu na ně vede relativní cesta (`img/logo.png`)
 - [ ] Obrázky se zobrazují i na GitHub Pages, nejen na tvém počítači
 
 > 💡 Tip: GitHub Pages rozlišuje velká a malá písmena. `Logo.PNG` a `logo.png` jsou pro něj dva různé soubory. Pojmenovávej obrázky malými písmeny bez diakritiky a mezer.
